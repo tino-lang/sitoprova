@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Via dell'Abbondanza</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color:#222;
+    background:#fff;
+    line-height:1.5;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:0 auto;
+    padding:40px 0;
+}
+
+h1,h2{
+    text-transform:uppercase;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:2rem;
+}
+
+h2{
+    text-align:center;
+    font-size:1.8rem;
+    margin-top:40px;
+}
+
+.hero img{
+    width:100%;
+    display:block;
+    margin-bottom:20px;
+}
+
+.hero p{
+    text-align:justify;
+}
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+    margin-top:30px;
+}
+
+.card{
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    max-width:220px;
+    height:150px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:10px 0 5px;
+    text-transform:uppercase;
+    font-size:1.5rem;
+}
+
+.card p{
+    font-size:0.9rem;
+}
+
+.testimonials{
+    margin-top:30px;
+    text-align:center;
+}
+
+.testimonials-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    margin-top:20px;
+}
+
+.testimonials p{
+    font-size:0.85rem;
+}
+
+.contacts{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    margin-top:30px;
+    align-items:center;
+}
+
+.contacts img{
+    width:100%;
+}
+
+.contact-info p{
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+    .grid-2,
+    .testimonials-grid,
+    .contacts{
+        grid-template-columns:1fr;
+    }
+
+    h1{
+        font-size:1.6rem;
+    }
+
+    h2{
+        font-size:1.5rem;
+    }
+
+    .card img{
+        max-width:100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- CHI SIAMO -->
+    <section class="hero">
+        <h1>Via dell'Abbondanza - Chi Siamo</h1>
+
+        <img src="hero.jpg" alt="Vigneto">
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
+            nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
+        </p>
+    </section>
+
+    <!-- ZONE PRODUZIONE -->
+    <section>
+        <h2>Le zone di produzione dei vini</h2>
+
+        <div class="grid-2">
+
+            <div class="card">
+                <img src="patagonia.jpg" alt="Patagonia">
+                <h3>Patagonia</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+
+            <div class="card">
+                <img src="mendoza.jpg" alt="Mendoza">
+                <h3>Mendoza</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+
+            <div class="card">
+                <img src="salta.jpg" alt="Salta">
+                <h3>Salta</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+
+            <div class="card">
+                <img src="sudamerica.jpg" alt="Sud America">
+                <h3>Altri Paesi Sudamericani</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVIZI -->
+    <section>
+        <h2>Servizi e particolarita'</h2>
+
+        <div class="grid-2">
+
+            <div class="card">
+                <img src="logistica.jpg" alt="Logistica">
+                <h3>Logistica</h3>
+                <p>
+                    Distribuzione nazionale ed estera.
+                    Gestione logistica e forniture per ristoranti,
+                    enoteche e partner commerciali.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="selezione.jpg" alt="Selezione">
+                <h3>Selezione</h3>
+                <p>
+                    Focus sui terroir estremi.
+                    Selezioniamo cantine che valorizzano
+                    i vigneti d'altura e le zone climatiche uniche.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="eventi.jpg" alt="Eventi">
+                <h3>Eventi</h3>
+                <p>
+                    Organizziamo eventi di degustazione e
+                    incontri dedicati alla cultura enologica.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="consulenza.jpg" alt="Consulenza">
+                <h3>Consulenza</h3>
+                <p>
+                    Supporto specialistico per professionisti
+                    del settore e sommelier.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DICONO DI NOI -->
+    <section>
+        <h2>Dicono di noi</h2>
+
+        <div class="testimonials-grid">
+
+            <div>
+                <p><strong>Corriere della Sera</strong></p>
+                <p>www.articolidigiornale.com</p>
+
+                <br>
+
+                <p><strong>Vinum</strong></p>
+                <p>www.articolidigiornale.com</p>
+
+                <br>
+
+                <p><strong>Gazzetta dello Sport</strong></p>
+                <p>www.articolidigiornale.com</p>
+            </div>
+
+            <div>
+                <p><strong>La Cucina Italiana</strong></p>
+                <p>www.articolidigiornale.com</p>
+
+                <br>
+
+                <p><strong>Corriere della Sera</strong></p>
+                <p>www.articolidigiornale.com</p>
+
+                <br>
+
+                <p><strong>Quattrocalici</strong></p>
+                <p>www.articolidigiornale.com</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTATTI -->
+    <section>
+        <h2>I Contatti</h2>
+
+        <div class="contacts">
+
+            <img src="mappa.jpg" alt="Mappa">
+
+            <div class="contact-info">
+                <p>Via Caffaro, 1/12 (16124 Genova)</p>
+                <p>Telefono: +39 0185 725401</p>
+                <p>viadellabbondanza@yahoo.it</p>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
